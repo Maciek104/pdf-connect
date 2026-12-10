@@ -1,32 +1,43 @@
-# React + TypeScript + Vite
+# 📄 PDF Connect
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+PDF Connect is an application designed to make working with PDF documents simple and convenient. It allows users to combine multiple PDF files into a single document quickly and easily.
 
-Currently, two official plugins are available:
+The project is being developed using React and Electron, making it possible to run both as a web application and as a standalone desktop application.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The main goals of the project are simplicity, performance, and privacy.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- 📂 Add multiple PDF files.
+- 🔀 Reorder added documents.
+- 🖱️ Drag & Drop file support.
+- 🔗 Merge multiple PDF documents into one file.
+- 📥 Download the generated PDF.
+- 🗑️ Remove selected files from the list.
+- 🔒 Local document processing without uploading files to external servers.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+---
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## 🛠️ Technologies
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,vite,electron,tailwind,html,css,js" />
+</p>
+
+---
+
+## 🔐 Privacy
+
+Privacy is one of the main priorities of PDF Connect.
+
+PDF documents are intended to be processed locally, without requiring users to upload their files to external servers. This ensures that users maintain control over their documents.
+
+---
+
+## 👨‍💻 Author
+
+**Maciej Stępień**
+
+- GitHub: [@Maciek104](https://github.com/Maciek104)
