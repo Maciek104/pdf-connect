@@ -1,42 +1,45 @@
-# 📄 PDF Connect
+# PDF Connect
 
-PDF Connect is an application designed to make working with PDF documents simple and convenient. It allows users to combine multiple PDF files into a single document quickly and easily.
+PDF Connect is a privacy-focused app for working with PDF files. Merge PDFs into one document or convert PDF pages to PNG/JPG images and download them as a ZIP archive.
 
-The project is being developed using React and Electron, making it possible to run both as a web application and as a standalone desktop application.
-
-The main goals of the project are simplicity, performance, and privacy.
-
----
+The app is built with React, TypeScript, and Vite, with Electron support for desktop use.
 
 ## ✨ Features
 
-- 📂 Add multiple PDF files.
-- 🔀 Reorder added documents.
-- 🖱️ Drag & Drop file support.
-- 🔗 Merge multiple PDF documents into one file.
-- 📥 Download the generated PDF.
-- 🗑️ Remove selected files from the list.
-- 🔒 Local document processing without uploading files to external servers.
+- Add PDFs using the file picker or drag and drop.
+- Reorder or remove PDFs before processing.
+- Merge multiple PDFs into one document and preview the result.
+- Convert every page of one or more PDFs to PNG or JPG.
+- Preview generated page images and download them in a ZIP archive.
+- Process documents locally without uploading them to external servers.
 
----
+## Getting started
+
+Install dependencies and start the development server:
+
+```sh
+npm install
+npm run dev
+```
+
+Run the production build and linter:
+
+```sh
+npm run build
+npm run lint
+```
 
 ## 🛠️ Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,vite,electron,tailwind,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,electron,tailwind" />
 </p>
 
----
+## Privacy
 
-## 🔐 Privacy
+PDF processing happens locally in the app. Files are not uploaded to an external server.
 
-Privacy is one of the main priorities of PDF Connect.
-
-PDF documents are intended to be processed locally, without requiring users to upload their files to external servers. This ensures that users maintain control over their documents.
-
----
-
-## 👨‍💻 Author
+## Author
 
 **Maciej Stępień**
 

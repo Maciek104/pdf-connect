@@ -18,9 +18,9 @@ type DocumentsProps = {
   documents: UploadedDocument[];
   onRemoveDocument: (index: number) => void;
   onMoveDocument: (fromIndex: number, toIndex: number) => void;
-  onGenerate: () => void;
-  isGenerating: boolean;
-  generateError: string | null;
+  onGenerate?: () => void;
+  isGenerating?: boolean;
+  generateError?: string | null;
 };
 
 type DocumentDragState = {
@@ -45,8 +45,8 @@ function Documents({
   onRemoveDocument,
   onMoveDocument,
   onGenerate,
-  isGenerating,
-  generateError,
+  isGenerating = false,
+  generateError = null,
 }: DocumentsProps) {
   const rowRefs = useRef(new Map<number, HTMLLIElement>());
   const dragStateRef = useRef<DocumentDragState | null>(null);
@@ -208,17 +208,18 @@ function Documents({
           </ul>
         )}
       </div>
-      {generateError && (
+      {onGenerate && generateError && (
         <p className="mx-4 mt-2 text-xs text-red-300" role="alert">
           {generateError}
         </p>
       )}
-      <button
-        type="button"
-        onClick={onGenerate}
-        disabled={documents.length === 0 || isGenerating}
-        aria-busy={isGenerating}
-        className="
+      {onGenerate && (
+        <button
+          type="button"
+          onClick={onGenerate}
+          disabled={documents.length === 0 || isGenerating}
+          aria-busy={isGenerating}
+          className="
             flex
             items-center
             gap-2
@@ -235,10 +236,11 @@ function Documents({
             disabled:cursor-not-allowed
             disabled:opacity-50
       "
-      >
-        <img src={buildIcon} alt="build icon" className="w-5 h-5" />
-        {isGenerating ? "GENERATING..." : "GENERATE PDF"}
-      </button>
+        >
+          <img src={buildIcon} alt="build icon" className="w-5 h-5" />
+          {isGenerating ? "GENERATING..." : "GENERATE PDF"}
+        </button>
+      )}
     </div>
   );
 }

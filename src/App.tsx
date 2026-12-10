@@ -1,11 +1,12 @@
 import './App.css'
 
-import { BrowserRouter, Route, Routes } from 'react-router'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router'
 
 import Topbar from './components/Topbar'
 import Sidebar from './components/Sidebar'
 
-import Home from './views/Home'
+import Merger from './views/Merger'
+import Converter from './views/Converter'
 import About from './views/About'
 
 function App() {
@@ -18,8 +19,12 @@ function App() {
             <Sidebar />
 
             <Routes>
-              <Route path="/home" element={<Home />} />
+              <Route path="/" element={<Navigate to="/merger" replace />} />
+              <Route path="/merger" element={<Merger />} />
+              <Route path="/home" element={<Navigate to="/merger" replace />} />
+              <Route path="/converter" element={<Converter />} />
               <Route path="/about" element={<About />} />
+              <Route path="*" element={<Navigate to="/merger" replace />} />
             </Routes>
           </div>
         </div>

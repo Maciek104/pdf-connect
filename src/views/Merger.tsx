@@ -5,7 +5,7 @@ import Documents, { type UploadedDocument } from "../components/Documents";
 import Preview from "../components/Preview";
 import { createPdfObjectUrl } from "../scripts/pdfPreview";
 
-function Home() {
+function Merger() {
   const [documents, setDocuments] = useState<UploadedDocument[]>([]);
   const nextDocumentId = useRef(0);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
@@ -98,4 +98,4 @@ function Home() {
   );
 }
 
-export default Home;
+export default Merger;
